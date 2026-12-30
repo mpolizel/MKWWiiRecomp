@@ -101,7 +101,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           NOTES: |
-            A test version of **Mario Kart Wii** (Wii) for PC. Reaches the menus and drives (2 drives, the stick steers); the GameCube controller is not done yet. Expect bugs.
+            **Mario Kart Wii** (Wii) for PC. This is still a **release candidate (RC)**: you may run into bugs. Please report any problem in [Issues](https://github.com/mpolizel/MKWWiiRecomp/issues), with what happened, where in the game, your graphics card and the log (how to find it is in the README).
+
+            Known issues: The GameCube controller does not work yet.
 
             Nothing of the game comes with it: it is built on your PC from your own copy (RMCE01), about 15 minutes the first time. How to play it is in the README.
 
