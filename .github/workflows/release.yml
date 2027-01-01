@@ -103,6 +103,18 @@ jobs:
           NOTES: |
             **Mario Kart Wii** (Wii) for PC. This is still a **release candidate (RC)**: you may run into bugs. Please report any problem in [Issues](https://github.com/mpolizel/MKWWiiRecomp/issues), with what happened, where in the game, your graphics card and the log (how to find it is in the README).
 
+            New in this version:
+
+            - Up to four can play, each with a gamepad or a Wii Remote of their own (Controls, in the settings).
+            - A gamepad can be a Classic Controller (Controls, in the settings).
+            - The square in the sky is gone, and what is far away is blurred as on the console.
+            - With DLSS, FSR or XeSS the clock and the texts stay sharp in a race.
+            - The settings (F2) show only what this game has, and all of it works: the game's language, and the volumes of the music and of the effects.
+            - The sounds the game plays from the Wii Remote's speaker are heard.
+            - Clocks and counters no longer lose digits for a moment on screens faster than 60 Hz.
+            - Your save is backed up before the game writes over it (see the README).
+            - The Wii recomps' own icon.
+
             Known issues: The GameCube controller does not work yet.
 
             Nothing of the game comes with it: it is built on your PC from your own copy (RMCE01), about 15 minutes the first time. How to play it is in the README.
